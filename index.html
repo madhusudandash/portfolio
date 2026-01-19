@@ -1,77 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Madhusudan Dash</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="logo">
-         <img
-          src="image/profile-pic.jpg"
-          width="100"
-          height="80"
-          alt=" "
-        />  
-        <h1 class="name">Madhusudan Dash</h1> 
-      </div> 
-      <nav class="navbar">
-            <a href="/About/"> About</a>
-            <a href="/Skills">Skills</a>
-            <a href="/Projects/">Projects</a>
-            <a href="/Experience/">Experience</a>
-            <a href="/Contact/">Contact</a>
-          </nav>
-         
-      
-    </header>
-    <div class="basic details">
-      <h2>Hi I'm Madhusudan Dash</h2>
-      <h4>PHP Developer</h4>
-      <a href="/view my work/">View My Work</a>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhusudan Dash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="image/profile-pic.jpg" width="100" height="80" alt="Profile picture" />
+      <h1 class="name">Madhusudan Dash</h1>
     </div>
-    <div class="about">
-      <h3>About Me</h3>
-      <p>
-        I am passionate full stack Php developer specializing Php,Laravel and
-        creating beautiful, responsive web applications. i am fresher to this
-        field but i enjoy to learn and implement idea onto code and combine it
-        as beautiful projects.
-      </p>
-    </div>
-    <div class="skills">
-      <h4>Skills</h4>
-      <nav>Php MySQL Laravel Html CSS Javascript Bootstrap SQLite</nav>
-    </div>
-    <div class="projects">
-      <h3>Projects</h3>
-      <a href="/portfolio website/">portfolio website</a>
-    </div>
-    <div class="Experiences">
-      <h3>Experiences</h3>
+    <nav class="navbar">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="basic-details">
+    <h2>Hi, I'm Madhusudan Dash</h2>
+    <h4>PHP Developer</h4>
+    <a href="#projects">View My Work</a>
+  </section>
+  <section id="about" class="about">
+    <h3>About Me</h3>
+    <p>
+      I am a passionate full-stack PHP developer specializing in PHP and Laravel,
+      focused on creating clean, responsive, and user-friendly web applications.
+      As a fresher, I enjoy learning new technologies and turning ideas into
+      well-structured and meaningful projects.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h3>Skills</h3>
+    <h4>Frontend</h4>
+    <ul class="skills-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+    <h4>Backend</h4>
+    <ul class="skills-list">
+      <li>MySQL</li>
+      <li>PHP</li>
+      <li>Laravel</li>
+    </ul>
+    <h4>Tools</h4>
+    <ul class="skills-list">
+      <li>GitHub</li>
+      <li>VS Code</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects">
+    <h3>Projects</h3>
+    <article class="project">
+      <h4>Portfolio Website</h4>
+      <p>a personal portfolio built with HTML , CSS for now . I am going to add JavaScript,MySQL,PHP ,Laravel later.</p>
+      <a href="#" target="_blank" rel="noopener noreferrer">view project</a>
+    </article>
+</section>
+
+    <section id="experience" class="experience">
+      <h3>Experience</h3>
       <ol>
-        <li>PGDCA Instructor at Basudev Institute</li>
-        <p>I taught PGDCA at basudev institute from 2021-2022</p>
-        <li>Founder & Teacher my own coaching center</li>
-        <p>
-          Since 2022, i have been runnin my own coaching center as Founder &
-          Teacher ,where I guide students of classes 5th to 7th. I focus on
-          building strong fundamentals,improving academic performance, and
-          creating a supportive learning environment for youngers
-        </p>
-        <div class="contact">
-          <h2>Contact Me</h2>
-          <p>Let's connect! Reach out via email or linkedIn</p>
-          Email :<a href="/dashmadhusudan48@mail.com/"
-            >dashmadhusudan48@mail.com</a
-          >
-          <br />
-          <a href="/linkedin/">LinkedIn</a> <br />
-          <a href="/Github/">Github</a>
-        </div>
+        <li>
+          <h4>PGDCA Instructor - Basudev Institute</h4>
+          <p>2021 - 2022</p>
+          <p>I taught PGDCA at Basudev Institute from 2021-2022</p>
+        </li>
+        <li>
+          <h4>Founder & Teacher My Coaching Center</h4>
+          <p>2022 - 2025</p>
+          <p>
+            Since 2022, I have been running my own coaching center as Founder &
+            Teacher ,where I guide students of classes 5th to 7th. I focus on
+            building strong fundamentals, improving academic performance, and
+            creating a supportive learning environment for younger students.
+          </p>
+        </li>
       </ol>
-    </div>
-  </body>
+    </section>
+    <section id="contact" class="contact">
+      <h3>Contact Me</h3>
+      <p>Let's connect! Reach out via email or LinkedIn.</p>
+      <p>
+        Email:
+        <a href="mailto:dashmadhusudan48@mail.com">
+          dashmadhusudan48@mail.com</a>
+      </p>
+    <p>
+      <a href="https://www.linkedin.com/in/madhusudandash/" 
+      target="_blank" 
+      rel="noopener noreferrer">LinkedIn</a> </p>
+
+      <p>
+        <a href="https://github.com/madhusudandash/portfolio"
+        target="_blank" 
+        rel="noopener noreferrer">GitHub
+      </a>
+      </p>
+    </section>
+
+</body>
+
 </html>
