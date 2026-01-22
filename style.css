@@ -34,6 +34,95 @@
     color: white; 
     font-size: 1em;
    
-} */ 
+} 
+
+ 
 
 
+  */
+
+
+
+
+
+
+
+  /* Global styles */
+  /* i am setting font, smooth scroll, background & text color for entire page */
+  body {
+     font-family: 'Inter', sans-serif;  /*use for text font "madhusudan dash"*/
+     scroll-behavior: smooth;        /* smooth rollin for anchor links */
+     background-color: #0d0d0d;    /* dark backgrounf color*/
+     color: #e0e0e0;      /*liht text on dark backround color */
+     margin: 0;
+     padding: 0;
+  }
+  /* remove default underline for all links*/
+  a{
+    text-decoration: none;
+    color: inherit;           /* inherit  text color for flexibility*/
+  }
+
+  /* HEADER AND HAVBAR  */
+  /* STICKY HEADER CONTAINER*/
+  header{
+    display: flex;    /*horizontal layout for logo , name and navbar*/
+    justify-content: space-between; /*it created space between all items inside <header>*/
+    align-items: center; /*i can say :-it align every thing in one row*/
+    padding: 15px 5%; /*it creates inner space for header*/
+    background-color: #1a1a2e;  /*i put navy dark color in header backround*/
+    color:white; /*put white text color*/
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /*shadow for depth*/
+
+    position: sticky; /*so this i used to stick the header when scrolling ,header not move or hide when user browse*/
+    top: 0; /*it put position at very top*/
+    z-index: 100; /*usin this for , staying header on other content*/
+  }
+  /* Logo image inside navbar */
+.header .logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /*it ive the image of mine in a cirsular shape (less than 50 it gives sqaue to circular shape)*/
+    border: 2px solid rgb(133, 41, 133); /*i put purple border in my picture*/
+    object-fit: cover; /*it maintain aspect ratio*/
+}
+
+/* Name next to logo */
+.header .name {
+   font-size: 1.5rem; /*my name "Madhusudan dash"i put size of that text*/
+   font-weight: 700;/*it put the boldness of text*/
+   margin-left: 15px;/*here i put space between logo and text*/
+   color:white; /*it put text color as white*/
+   transition: color 0.3s ease;/*smooth color change on hoover*/ 
+}
+/* Hoover effecton name */
+.header .name:hover {
+color: #8b5cf6; /*change to neon purple on hoover*/
+cursor: pointer; /*pointer indicates clickable*/
+}
+/*Navbar cointainer*/
+.navbar{
+    display: flex; /*put in horizontal line */
+    gap: 20px; /*put gap between them */
+}
+
+/*Navbar links*/
+.navbar a{
+    color: white;  /*white text*/
+    font-weight: 500; /*font weight (bold look)*/
+    padding: 5px 8px; /* small padding for clickable area*/
+    border-radius: 5px; /* rounded corners on hoover*/
+    transition: all 0.3s ease; /*smooth hoover efffect*/
+}
+
+/* Hoover effects for navbar links */
+.navbar a:hover{
+    background: #8b5cf6; /*neon purple color*/
+    box-shadow: 0 4px 15px rgba(139,92,246,0.4); /*low effect*/
+    transform: translateY(-2px); /*slight lift efect*/
+}
+/*Hero Section*/
+/*Fix sticky header ooverlapping section headings*/
+section{
+    scroll-margin-top:110px ;/*when i click on nav menu it show the accurate headings*/
+} 
