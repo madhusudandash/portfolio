@@ -47,82 +47,349 @@
 
 
 
-  /* Global styles */
-  /* i am setting font, smooth scroll, background & text color for entire page */
-  body {
-     font-family: 'Inter', sans-serif;  /*use for text font "madhusudan dash"*/
-     scroll-behavior: smooth;        /* smooth rollin for anchor links */
-     background-color: #0d0d0d;    /* dark backgrounf color*/
-     color: #e0e0e0;      /*liht text on dark backround color */
+ /* Global styles */
+ /* i am setting font, smooth scroll, background & text color for entire page */
+ body {
+     font-family: 'Inter', sans-serif;
+     /*use for text font "madhusudan dash"*/
+     scroll-behavior: smooth;
+     /* smooth rollin for anchor links */
+     background-color: #0d0d0d;
+     /* dark backgrounf color*/
+     color: #e0e0e0;
+     /*liht text on dark backround color */
      margin: 0;
      padding: 0;
-  }
-  /* remove default underline for all links*/
-  a{
-    text-decoration: none;
-    color: inherit;           /* inherit  text color for flexibility*/
-  }
+ }
 
-  /* HEADER AND HAVBAR  */
-  /* STICKY HEADER CONTAINER*/
-  header{
-    display: flex;    /*horizontal layout for logo , name and navbar*/
-    justify-content: space-between; /*it created space between all items inside <header>*/
-    align-items: center; /*i can say :-it align every thing in one row*/
-    padding: 15px 5%; /*it creates inner space for header*/
-    background-color: #1a1a2e;  /*i put navy dark color in header backround*/
-    color:white; /*put white text color*/
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /*shadow for depth*/
+ /* remove default underline for all links*/
+ a {
+     text-decoration: none;
+     color: inherit;
+     /* inherit  text color for flexibility*/
+ }
 
-    position: sticky; /*so this i used to stick the header when scrolling ,header not move or hide when user browse*/
-    top: 0; /*it put position at very top*/
-    z-index: 100; /*usin this for , staying header on other content*/
-  }
-  /* Logo image inside navbar */
-.header .logo img {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%; /*it ive the image of mine in a cirsular shape (less than 50 it gives sqaue to circular shape)*/
-    border: 2px solid rgb(133, 41, 133); /*i put purple border in my picture*/
-    object-fit: cover; /*it maintain aspect ratio*/
-}
+ /* HEADER AND HAVBAR  */
+ /* STICKY HEADER CONTAINER*/
+ .header {
+     display: flex;
+     /*horizontal layout for logo , name and navbar*/
+     justify-content: space-between;
+     /*it created space between all items inside <header>*/
+     align-items: center;
+     /*i can say :-it align every thing in one row*/
+     padding: 15px 5%;
+     /*it creates inner space for header*/
+     background-color: #1a1a2e;
+     /*i put navy dark color in header backround*/
+     color: white;
+     /*put white text color*/
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     /*shadow for depth*/
 
-/* Name next to logo */
-.header .name {
-   font-size: 1.5rem; /*my name "Madhusudan dash"i put size of that text*/
-   font-weight: 700;/*it put the boldness of text*/
-   margin-left: 15px;/*here i put space between logo and text*/
-   color:white; /*it put text color as white*/
-   transition: color 0.3s ease;/*smooth color change on hoover*/ 
-}
-/* Hoover effecton name */
-.header .name:hover {
-color: #8b5cf6; /*change to neon purple on hoover*/
-cursor: pointer; /*pointer indicates clickable*/
-}
-/*Navbar cointainer*/
-.navbar{
-    display: flex; /*put in horizontal line */
-    gap: 20px; /*put gap between them */
-}
+     position: sticky;
+     /*so this i used to stick the header when scrolling ,header not move or hide when user browse*/
+     top: 0;
+     /*it put position at very top*/
+     z-index: 100;
+     /*usin this for , staying header on other content*/
+ }
 
-/*Navbar links*/
-.navbar a{
-    color: white;  /*white text*/
-    font-weight: 500; /*font weight (bold look)*/
-    padding: 5px 8px; /* small padding for clickable area*/
-    border-radius: 5px; /* rounded corners on hoover*/
-    transition: all 0.3s ease; /*smooth hoover efffect*/
-}
+ /* Logo image inside navbar */
+ .header .logo img {
+     width: 60px;
+     height: 60px;
+     border-radius: 50%;
+     /*it ive the image of mine in a cirsular shape (less than 50 it gives sqaue to circular shape)*/
+     border: 2px solid rgb(133, 41, 133);
+     /*i put purple border in my picture*/
+     object-fit: cover;
+     /*it maintain aspect ratio*/
+ }
 
-/* Hoover effects for navbar links */
-.navbar a:hover{
-    background: #8b5cf6; /*neon purple color*/
-    box-shadow: 0 4px 15px rgba(139,92,246,0.4); /*low effect*/
-    transform: translateY(-2px); /*slight lift efect*/
-}
-/*Hero Section*/
-/*Fix sticky header ooverlapping section headings*/
-section{
-    scroll-margin-top:110px ;/*when i click on nav menu it show the accurate headings*/
-} 
+ /* Name next to logo */
+ .header .name {
+     font-size: 1.5rem;
+     /*my name "Madhusudan dash"i put size of that text*/
+     font-weight: 700;
+     /*it put the boldness of text*/
+     margin-left: 15px;
+     /*here i put space between logo and text*/
+     color: white;
+     /*it put text color as white*/
+     transition: color 0.3s ease;
+     /*smooth color change on hover*/
+ }
+
+ /* Hover effecton name */
+ .header .name:hover {
+     color: #8b5cf6;
+     /*change to neon purple on hover*/
+     cursor: pointer;
+     /*pointer indicates clickable*/
+ }
+
+ /*Navbar cointainer*/
+ .navbar {
+     display: flex;
+     /*put in horizontal line */
+     gap: 20px;
+     /*put gap between them */
+ }
+
+ /*Navbar links*/
+ .navbar a {
+     color: white;
+     /*white text*/
+     font-weight: 500;
+     /*font weight (bold look)*/
+     padding: 5px 8px;
+     /* small padding for clickable area*/
+     border-radius: 5px;
+     /* rounded corners on hover*/
+     transition: all 0.3s ease;
+     /*smooth hover efffect*/
+ }
+
+ /* Hover effects for navbar links */
+ .navbar a:hover {
+     background: #8b5cf6;
+     /*neon purple color*/
+     box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+     /*low effect*/
+     transform: translateY(-2px);
+     /*slight lift efect*/
+ }
+
+ /*Hero Section*/
+ /*Fix sticky header ooverlapping section headings*/
+ .hero {
+     height: 100vh;
+     /*it take full screen height */
+     background: linear-gradient(135deg, #1e1e2f, #3b2a6d);
+     display: flex;
+     /*flex for centerin content*/
+     justify-content: center;
+     /*center horizontally*/
+     align-items: center;
+     /*center vertically*/
+     flex-direction: column;
+     /*stack elements vertically*/
+     text-align: center;
+     /*text in center*/
+     overflow: hidden;
+     /*prevent overflow artifacts*/
+     position: relative;
+     /*for z-index layering*/
+     padding: 0 20px;
+     /*padding for small screens*/
+ }
+
+ /*Hero main heading*/
+ .hero h2 {
+     font-size: 5rem;
+     /*large heading*/
+     font-weight: 700;
+     /*bold text*/
+     color: #9b5de5;
+     /*neon purple text*/
+     margin: 0;
+     /*remove default margin*/
+     text-shadow: 0 0 3px #7b2cbf;
+     /*glow effect*/
+     animation: glow 2s ease-in-out infinite alternate;
+     /*neon animation*/
+ }
+
+ /*Hero subheading h4*/
+ .hero h4 {
+     font-size: 2rem;
+     /*size of heading*/
+     font-weight: 500;
+     /*weiht of text*/
+     color: #e0e0e0;
+     /*light text*/
+     margin: 10px 0 20px 0;
+     /*spacing*/
+     animation: slideUp 1s forwards 0.5s;
+     /*slde-in animation from buttom*/
+ }
+
+ /*Hero button*/
+ .hero a {
+     background: linear-gradient(235deg, #9b5de5, #3a0ca3);
+     /*gradiant button*/
+     color: white;
+     /*text color*/
+     padding: 0.75rem;
+     /*paddin inside button*/
+     border-radius: 50px;
+     /*it give rounded shape to button */
+     font-weight: 700;
+     /*bold text*/
+     transition: all 0.3s ease;
+     /*smooth hover*/
+ }
+
+ /*Hover effects for hero section*/
+ .hero a:hover {
+     background: linear-gradient(135deg, #3a0ca3, #9b5de5);
+     /*inverted gradient*/
+     transform: translateY(-3px);
+     /*slight lift*/
+     box-shadow: 0 8px 20px rgba(155, 93, 229, 0.5);
+     /*glow*/
+ }
+
+ /*ANIMATIONS*/
+ /*Neon glow keyframe*/
+ @keyframes glow {
+     0% {
+         text-shadow: 0 0 1px #9b5de5, 0 0 2px #7b2cbf;
+     }
+
+     50% {
+         text-shadow: 0 0 2px #7b2cbf, 0 0 3px #9b5de5;
+     }
+
+     100% {
+         text-shadow: 0 0 1px #9b5de5, 0 0 2px #7b2cbf;
+     }
+ }
+
+ /*slide up animation for hero subheading*/
+ .slide-in {
+     opacity: 0;
+     transform: translateY(20px);
+     animation: slideUp 1s forwards 0.5s;
+ }
+
+ @keyframes slideUp {
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+
+ /*SECTIONS*/
+ /*all sections padding and scroll offset*/
+ /* section { */
+ /* scroll-margin-top: 117px; */
+ /*when i click on nav menu it show the accurate headings*/
+ /* } */
+ section {
+     padding: 30px 5%;
+     scroll-margin-top: 80px;
+ }
+
+ /*SKILLS*/
+ .skills-list {
+     list-style: none;
+     /*remove bullets*/
+     padding: 0;
+     display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+     /*space between skills item*/
+ }
+
+ .skills-list li {
+     background: rgba(139, 92, 246, 0.1);
+     /*slight purple backround*/
+     padding: 0.5rem 1rem;
+
+     border-radius: 2rem;
+     /*rounded shape*/
+     font-weight: 700;
+     /*boldness of text*/
+     transition: all 0.3s ease;
+ }
+
+ .skills-list li:hover {
+     transform: scale(1.1);
+     /*enlarge on hover*/
+     box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+     /*glow effect*/
+ }
+
+
+ /*PROJECTS*/
+ .project {
+     background: #1a1a2e;
+     padding: 20px;
+     margin-bottom: 20px;
+     border-radius: 15px;
+     transition: all 0.3s ease;
+ }
+
+ .project a {
+     display: inline-block;
+     margin-top: 10px;
+     padding: .5rem 1rem;
+     border-radius: 50px;
+     background: purple;
+     color: white;
+     transition: all 0.3s ease;
+ }
+
+ .project a:hover {
+     background: #3b82f6;
+     transform: translateY(-5px);
+     box-shadow: 0 8px 20px rgba(59, 92, 246, 0.3);
+ }
+
+ /*EXPERIENCE*/
+ .experience ol {
+     padding-left: 20px;
+ }
+
+ .experience li {
+     margin-bottom: 20px;
+     background: #1a1a2e;
+     padding: 15px;
+     border-radius: 15px;
+     transition: all 0.3s ease;
+ }
+
+ .experience li:hover {
+     transform: translateY(-1px);
+     box-shadow: 0 5px 20px rgba(139, 92, 246, 0.3); /*low on hover*/
+ }
+
+ /*CONTACT*/
+ #contact a{
+    color: #8b5cf6; /*neon purple color*/
+    transition: all 0.3s ease;
+ }
+
+ #contact a:hover {
+     color: #a78bfa; /*liht purple color*/
+     text-decoration: none;
+ }
+
+ /*FOOTER*/
+ .footer {
+    text-align: center;   /*text in center*/
+    padding: 20px;
+    background-color: #1a1a2e;
+    color: white;
+    font-size: 1rem;
+ }
+
+ /*MEDIA QUERIES*/
+ @media (max-width:768px){
+    .header{
+        flex-direction: column; /*stack logo + navbar vertically*/
+        gap: 10px;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center; /*center navbar links*/
+    }
+    .hero h2{
+        font-size: 2.2rem; /*smaller heading on mobile*/
+    }
+    .hero h4{
+        font-size: 1.2rem;
+    }
+ }
