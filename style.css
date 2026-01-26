@@ -353,43 +353,53 @@
 
  .experience li:hover {
      transform: translateY(-1px);
-     box-shadow: 0 5px 20px rgba(139, 92, 246, 0.3); /*low on hover*/
+     box-shadow: 0 5px 20px rgba(139, 92, 246, 0.3);
+     /*low on hover*/
  }
 
  /*CONTACT*/
- #contact a{
-    color: #8b5cf6; /*neon purple color*/
-    transition: all 0.3s ease;
+ #contact a {
+     color: #8b5cf6;
+     /*neon purple color*/
+     transition: all 0.3s ease;
  }
 
  #contact a:hover {
-     color: #a78bfa; /*liht purple color*/
+     color: #a78bfa;
+     /*liht purple color*/
      text-decoration: none;
  }
 
  /*FOOTER*/
  .footer {
-    text-align: center;   /*text in center*/
-    padding: 20px;
-    background-color: #1a1a2e;
-    color: white;
-    font-size: 1rem;
+     text-align: center;
+     /*text in center*/
+     padding: 20px;
+     background-color: #1a1a2e;
+     color: white;
+     font-size: 1rem;
  }
 
  /*MEDIA QUERIES*/
- @media (max-width:768px){
-    .header{
-        flex-direction: column; /*stack logo + navbar vertically*/
-        gap: 10px;
-    }
-    .navbar{
-        flex-wrap: wrap;
-        justify-content: center; /*center navbar links*/
-    }
-    .hero h2{
-        font-size: 2.2rem; /*smaller heading on mobile*/
-    }
-    .hero h4{
-        font-size: 1.2rem;
-    }
+ @media (max-width:768px) {
+     .header {
+         flex-direction: column;
+         /*stack logo + navbar vertically*/
+         gap: 10px;
+     }
+
+     .navbar {
+         flex-wrap: wrap;
+         justify-content: center;
+         /*center navbar links*/
+     }
+
+     .hero h2 {
+         font-size: 2.2rem;
+         /*smaller heading on mobile*/
+     }
+
+     .hero h4 {
+         font-size: 1.2rem;
+     }
  }
